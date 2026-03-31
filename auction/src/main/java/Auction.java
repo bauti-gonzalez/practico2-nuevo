@@ -7,6 +7,7 @@ public class Auction
 {
     private ArrayList<Lot> lots;
     private int nextLotNumber;
+    // Define any necessary fields here ...
 
     /**
      * @post Una subasta es creada.
