@@ -1,4 +1,5 @@
 import java.util.ArrayList;
+import java.util.List;
 
 /**
  * Clase que modela una subasta
@@ -79,14 +80,25 @@ public class Auction
      * @post La subasta está cerrada y los lotes vendidos son mostrados por pantalla.
      */
     public void close() {
-        //TODO: implementar este método
+        
+        System.out.println("la subasta cerro, los lotes vendidos son " + );
     }
+
+    public List<Lot> lotesVendidos(){
+            List<Lot> lotesVendidos = new List<Lot>() {
+                
+            }();
+    
+
+                
+        }
     
     /**
      * @pre {@code 0 < lotNumber <= maxLotNumber()}.
      * @post La oferta ganadora para el lote 'lotNumber' es retornada.
      */
     public Bid getHighestBid(int lotNumber) {
+        
         return null; //TODO: implementar este método
     }
     
@@ -94,7 +106,14 @@ public class Auction
      * @post Una lista con todos los lotes sin vender es devuelta.
      */
     public ArrayList<Lot> getUnsold() {
-        return null; //TODO: implementar este método
+         ArrayList<Lot> getUnsold = new ArrayList<>();
+         for(Lot x: lots){
+            if(x.getHighestBid() == 0){
+                getUnsold.add(x);
+            }
+            }
+
+        return getUnsold; //TODO: implementar este método
     }
     
 }

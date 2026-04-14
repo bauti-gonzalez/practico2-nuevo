@@ -1,6 +1,6 @@
 
 
-import static org.junit.jupiter.api.Assertions.*;
+/**import static org.junit.jupiter.api.Assertions.*;
 import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
@@ -9,18 +9,27 @@ import org.junit.jupiter.api.Test;
  */
 public class ClubTest
 {
+    public static void main(String[] args) {
+      Club river = new Club();
+      System.out.println(river.numberOfMembers());
+      Membership m1 = new Membership("JUAN FERNANDO QUINTERO", 1, 1998);
+      river.join(m1);
+      System.out.println(river.numberOfMembers());
+
+    }
     /*"Disabling all test until the Club class methods are fully implemented"*/
     
-    /*
-    @Test
-    public void testJoin()
+    
+    /**public void testJoin()
     {
         Club club2 = new Club();
         Membership membersh2 = new Membership("Dijkstra", 4, 1972);
         club2.join(membersh2);
         assertEquals(1, club2.numberOfMembers());
-    }
+    } 
     */
+    
+    
     
     /*
     @Test
